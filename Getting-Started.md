@@ -12,7 +12,7 @@ Before you get started, ensure you have the following installed on your system:
 
 ## Configuration
 
-OpenAI Hub requires a configuration file to start. You can find an example configuration file named `config.toml` in the repository. Fill out the `api_keys` field with your OpenAI API keys. Check the [Configuration](https://github.com/your-username/openai-hub/wiki/Configuration) page on the wiki for more details on each configuration option.
+OpenAI Hub requires a configuration file to start. You can find an example configuration file named `config.toml` in the repository. Fill out the `api_keys` field with your OpenAI API keys. Check the [Configuration](https://github.com/lightsing/openai-hub/wiki/Configuration) page on the wiki for more details on each configuration option.
 
 ## Running OpenAI Hub
 
@@ -21,7 +21,7 @@ OpenAI Hub requires a configuration file to start. You can find an example confi
 First, clone the OpenAI Hub repository using the following command:
 
 ```bash
-git clone https://github.com/your-username/openai-hub.git
+git clone https://github.com/lightsing/openai-hub.git
 cd openai-hub
 ```
 
