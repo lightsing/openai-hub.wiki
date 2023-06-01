@@ -1,5 +1,3 @@
-# Getting Started
-
 Welcome to the OpenAI Hub project! This guide will help you get started with setting up and running your own instance of the OpenAI Hub.
 
 ## Prerequisites
